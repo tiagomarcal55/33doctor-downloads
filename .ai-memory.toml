@@ -1,0 +1,7 @@
+workspace = "tiago-marcal"
+project = "33doctor"
+
+# Resumo do projeto injetado no início de cada sessão (ai-memory 2.6+).
+[briefing]
+inject_on_session_start = true
+max_chars = 4000
