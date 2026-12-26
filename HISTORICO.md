@@ -1,1 +1,2 @@
 - 2026-10-20: CONTEXTO.md criado.
+- 2026-12-26: contexto e README apontam para as linhas atuais (Conector, Desktop e Android do CRM33) sem copiar versão; citavam apps e repositório aposentados.
